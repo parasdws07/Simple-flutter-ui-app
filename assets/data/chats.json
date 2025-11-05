@@ -1,0 +1,164 @@
+{
+  "matches": [
+    {
+      "name": "Dianne",
+      "age": 19,
+      "image": "https://picsum.photos/200?random=1"
+    },
+    {
+      "name": "Jane",
+      "age": 21,
+      "image": "https://picsum.photos/200?random=2"
+    },
+    {
+      "name": "Betty",
+      "age": 24,
+      "image": "https://picsum.photos/200?random=3"
+    },
+    {
+      "name": "Sarah",
+      "age": 22,
+      "image": "https://picsum.photos/200?random=4"
+    },
+    {
+      "name": "Julie",
+      "age": 21,
+      "image": "https://picsum.photos/200?random=5"
+    },
+    {
+      "name": "Regina",
+      "age": 21,
+      "image": "https://picsum.photos/200?random=6"
+    }
+  ],
+  "chats": [
+    {
+      "name": "Peggie",
+      "age": 23,
+      "image": "https://picsum.photos/200?random=7",
+      "last_message": "That sounds like a lot of fun! Would you like...",
+      "last_message_time": "5 mins",
+      "online": true
+    },
+    {
+      "name": "Eve",
+      "age": 22,
+      "image": "https://picsum.photos/200?random=8",
+      "last_message": "I'm good! Thanks",
+      "last_message_time": "38 mins",
+      "online": false
+    },
+    {
+      "name": "Sofi",
+      "age": 26,
+      "image": "https://picsum.photos/200?random=9",
+      "last_message": "Yes, it works for me! See you!",
+      "last_message_time": "2 hrs",
+      "online": true
+    },
+    {
+      "name": "Rachel",
+      "age": 23,
+      "image": "https://picsum.photos/200?random=10",
+      "last_message": "Yeah!",
+      "last_message_time": "8 hrs",
+      "online": false
+    },
+    {
+      "name": "Roberta",
+      "age": 25,
+      "image": "https://picsum.photos/200?random=11",
+      "last_message": "How are you doing?",
+      "last_message_time": "2 days",
+      "online": false
+    },
+    {
+      "name": "Rosella",
+      "age": 21,
+      "image": "https://picsum.photos/200?random=12",
+      "last_message": "Maybe tomorrow?",
+      "last_message_time": "Last week",
+      "online": true
+    },
+    {
+      "name": "Anna",
+      "age": 28,
+      "image": "https://picsum.photos/200?random=13",
+      "last_message": "Looking forward to the weekend!",
+      "last_message_time": "10 mins",
+      "online": true
+    },
+    {
+      "name": "Brian",
+      "age": 30,
+      "image": "https://picsum.photos/200?random=14",
+      "last_message": "Sent you the documents.",
+      "last_message_time": "20 mins",
+      "online": false
+    },
+    {
+      "name": "Clara",
+      "age": 27,
+      "image": "https://picsum.photos/200?random=15",
+      "last_message": "Can we reschedule?",
+      "last_message_time": "33 mins",
+      "online": true
+    },
+    {
+      "name": "Derek",
+      "age": 29,
+      "image": "https://picsum.photos/200?random=16",
+      "last_message": "Happy Birthday!",
+      "last_message_time": "1 hr",
+      "online": false
+    },
+    {
+      "name": "Ella",
+      "age": 25,
+      "image": "https://picsum.photos/200?random=17",
+      "last_message": "Let's catch up later.",
+      "last_message_time": "3 hrs",
+      "online": true
+    },
+    {
+      "name": "Finn",
+      "age": 31,
+      "image": "https://picsum.photos/200?random=18",
+      "last_message": "Movie night?",
+      "last_message_time": "6 hrs",
+      "online": false
+    },
+    {
+      "name": "Grace",
+      "age": 24,
+      "image": "https://picsum.photos/200?random=19",
+      "last_message": "Call me when free.",
+      "last_message_time": "10 hrs",
+      "online": true
+    },
+    {
+      "name": "Hank",
+      "age": 26,
+      "image": "https://picsum.photos/200?random=20",
+      "last_message": "Got your message.",
+      "last_message_time": "12 hrs",
+      "online": false
+    },
+    {
+      "name": "Iris",
+      "age": 29,
+      "image": "https://picsum.photos/200?random=21",
+      "last_message": "Thanks for visiting!",
+      "last_message_time": "1 day",
+      "online": true
+    },
+    {
+      "name": "Jack",
+      "age": 30,
+      "image": "https://picsum.photos/200?random=22",
+      "last_message": "See you soon.",
+      "last_message_time": "3 days",
+      "online": false
+    }
+  ]
+}
